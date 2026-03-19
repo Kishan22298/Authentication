@@ -1,0 +1,16 @@
+# Backend (Java / IntelliJ)
+target/
+*.class
+*.log
+.idea/
+*.iml
+
+# Frontend (Node / React)
+node_modules/
+dist/
+build/
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
